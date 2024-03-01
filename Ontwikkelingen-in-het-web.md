@@ -1,4 +1,4 @@
-Om op de hoogte blijven van de nieuwste ontwikkelingen van het Web/ Frontend Development, ben ik de volgende dingen gaan doen:
+Om op de hoogte te blijven van de nieuwste ontwikkelingen van het Web/ Frontend Development, ben ik de volgende dingen gaan doen:
 
 ## Blogs volgen
 
