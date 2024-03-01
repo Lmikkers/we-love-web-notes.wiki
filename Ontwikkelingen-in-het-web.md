@@ -109,5 +109,5 @@ function slideRight() {
 ### CSS SVG
 Ik wilde voor mijn project gebruik maken van een `svg` die ik kan aanpassen met `css`. Ik wist alleen niet hoe ik dit moest doen, dus ben ik gaan Googelen en kwam uit op dit artikel: https://css-tricks.com/using-svg/#:~:text=We%20can%20use%20SVG%20in,it%20will%20be%20added%20automagically.
 
-Door dit artikel weet ik nu hoe ik een `svg` kan gebruiken en hem kan stylen met css, door hem als `<svg>` erin te zetten en van Illustrator de code te pakken bijvoorbeeld.
+Door dit artikel weet ik nu hoe ik een `svg` kan gebruiken en hem kan stylen met `css`, door hem als `<svg>` erin te zetten en van Illustrator de code te pakken bijvoorbeeld.
 
