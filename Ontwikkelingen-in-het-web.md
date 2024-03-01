@@ -2,6 +2,7 @@ Om goed op de hoogte te zijn van de nieuwste ontwikkelingen in het web/ frontend
 
 ## Blogs volgen
 > CSS
+Ik heb me ingeschreven op CSS-Weekly, hierdoor krijg ik elke week artikels, tutorials, experiments, and tools. Ik hoop dat dit gaat helpen met het op de hoogte te houden van css. Ik kijk ook af en toe op CSS-tricks. Ik gebruik namelijk veel `CSS` met mij projecten.
 
 > JS
 
